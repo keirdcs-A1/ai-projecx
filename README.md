@@ -2,7 +2,7 @@
 
 The public portfolio of Keir Thompson: software, games and experiments built with AI coding agents.
 
-Live site (once GitHub Pages is switched on): https://keirdcs-a1.github.io/ai-projecx/
+Live site: https://keirdcs-a1.github.io/ai-projecx/ (GitHub Pages). A Vercel copy is being set up from this same repo; once it is confirmed working it becomes the main address.
 
 ## What is in here
 
@@ -11,6 +11,12 @@ Live site (once GitHub Pages is switched on): https://keirdcs-a1.github.io/ai-pr
 - `play/` and `tools/`: standalone browser apps (Evolution Sandbox, Vaelor, AI Lab Tycoon, Wikipedia Sprint, Tidemark, Monthly Budget Planner, Iran Situation Monitor). Each has `EXPORT-NOTES.md` with its data notes and licences.
 
 Everything is plain static files: no build step, no server, no accounts, cookies or analytics.
+
+## Hosting
+
+- `vercel.json` tells Vercel to serve the files exactly as they are: no framework, no build, pages keep their `.html` addresses. It also adds two standard safety headers.
+- `.nojekyll` is for GitHub Pages. Both hosts can run side by side from the same `main` branch.
+- Every link in the site is relative, so it works both under `/ai-projecx/` on GitHub Pages and at the root of a Vercel address.
 
 ## Preview locally
 

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"/><link rel="canonical" href="https://ai-projecx.vercel.app/games/"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Games | AI ProjecX</title>
+<meta name="description" content="Games built by Keir Thompson with AI coding agents. Most play right here in your browser."/>
+<style>
+:root{--bg:#0e131a;--panel:#151c26;--panel-2:#1b2431;--ink:#eef2f7;--muted:#9aa6b6;--line:#2a3544;--blue:#90b5e8;--gold:#e8c27a;--mono:"SFMono-Regular",Consolas,Menlo,monospace;--sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:16px;top:16px;background:var(--ink);color:var(--bg);padding:8px 12px;z-index:9}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.wordmark{white-space:nowrap;font-weight:700;letter-spacing:-.02em;font-size:20px;text-decoration:none}
+.wordmark span{color:var(--blue);font-style:italic}
+.wordmark small{display:block;font:500 10px/1 var(--mono);letter-spacing:.18em;color:var(--muted);margin-top:6px}
+nav{display:flex;gap:22px;font-size:14px}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover,nav a:focus-visible{color:var(--ink)}
+.hero{padding:72px 0 40px}
+.eyebrow{font:500 11px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--blue)}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(48px,8vw,96px);line-height:.95;letter-spacing:-.03em;margin:18px 0 20px}
+h1 em{color:var(--gold)}
+.lead{max-width:620px;color:var(--muted);font-size:18px;margin:0}
+h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;margin:10px 0 24px}
+section{padding:36px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.game{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.game:hover{transform:translateY(-3px);border-color:#3a4a60}
+.shot{aspect-ratio:16/10;background:#0a0e13;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot.portrait img{width:auto;height:100%;object-fit:contain}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.meta{display:flex;justify-content:space-between;gap:12px;font:500 10px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.state{color:var(--gold)}
+h3{margin:4px 0 0;font-size:22px;letter-spacing:-.01em}
+.tag{margin:0;color:var(--ink);font-family:Georgia,serif;font-style:italic;font-size:17px}
+.desc{margin:0;color:var(--muted);font-size:14.5px}
+.actions{margin-top:auto;padding-top:14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.play{display:inline-block;background:var(--blue);color:#0b1119;font-weight:700;font-size:14px;text-decoration:none;padding:10px 18px;border-radius:999px}
+.play:hover,.play:focus-visible{background:#b3cdf2}
+.more{font-size:13.5px;color:var(--muted)}
+.feature{display:grid;grid-template-columns:1.4fr 1fr;gap:0}
+.feature .shot{aspect-ratio:auto;min-height:100%}
+.feature .body{padding:32px}
+.feature h3{font-size:32px}
+.note{color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:22px;margin-top:20px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+footer nav{gap:18px}
+@media (max-width:600px){header nav a:nth-child(2),header nav a:nth-child(3){display:none}header{gap:16px}}
+@media (max-width:800px){.feature{grid-template-columns:1fr}.feature .shot{aspect-ratio:16/10}nav{gap:14px}.hero{padding-top:48px}}
+@media (prefers-reduced-motion:reduce){.game{transition:none}.game:hover{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrap">
+<header>
+<a class="wordmark" href="../index.html" aria-label="AI ProjecX home">AI PROJEC<span>X</span><small>GAMES · KEIR THOMPSON</small></a>
+<nav aria-label="Main navigation"><a href="../index.html">Portfolio</a><a href="../index.html#projects">Projects</a><a href="../about.html">About</a><a href="../archive.html">Archive</a></nav>
+</header>
+</div>
+<main id="main" class="wrap">
+<div class="hero">
+<span class="eyebrow">AI ProjecX / Games</span>
+<h1>Press <em>play.</em></h1>
+<p class="lead">Games built with AI coding agents. Most run right here in your browser, with nothing to install and no account needed. They are works in progress, so expect rough edges.</p>
+</div>
+
+<section aria-labelledby="featured">
+<span class="eyebrow">Featured</span>
+<h2 id="featured">Start here</h2>
+<article class="game feature">
+<div class="shot"><img src="img/vaelor.jpg" alt="Vaelor’s three-dimensional city, character, quest tracker, minimap and action bar." width="1200" height="750"/></div>
+<div class="body">
+<div class="meta"><span>Role-playing · browser</span><span class="state">In development</span></div>
+<h3>Vaelor</h3>
+<p class="tag">Uniting the stars.</p>
+<p class="desc">The relay network that once joined the stars has fallen over the planet Vaelor. Explore, talk, gather, craft and fight to recover its pieces, then decide who controls it. A Godot version is on the way; this is the web version.</p>
+<div class="actions"><a class="play" href="../play/vaelor/">Play Vaelor</a><a class="more" href="../projects/vaelor.html">About the project</a></div>
+</div>
+</article>
+</section>
+
+<section aria-labelledby="browser">
+<span class="eyebrow">Play in your browser</span>
+<h2 id="browser">More to play now</h2>
+<div class="grid">
+<article class="game">
+<div class="shot"><img src="img/choose-life.jpg" alt="Evolution Sandbox’s world of evolving creatures." width="1200" height="675" loading="lazy"/></div>
+<div class="body">
+<div class="meta"><span>Artificial life</span><span class="state">Prototype</span></div>
+<h3>Evolution Sandbox</h3>
+<p class="tag">Seed a world. See what survives.</p>
+<p class="desc">Creatures inherit their bodies and brains, and survival does the selecting. Watch, inspect or step in. Best on a larger screen.</p>
+<div class="actions"><a class="play" href="../play/evolution-sandbox/">Play</a><a class="more" href="../projects/choose-life.html">About</a></div>
+</div>
+</article>
+<article class="game">
+<div class="shot"><img src="img/wikipedia-sprint.jpg" alt="Wikipedia Sprint’s article-to-article challenge." width="1200" height="675" loading="lazy"/></div>
+<div class="body">
+<div class="meta"><span>Puzzle · race</span><span class="state">Prototype</span></div>
+<h3>Wikipedia Sprint</h3>
+<p class="tag">Two articles. Three minutes. Links only.</p>
+<p class="desc">Get from one Wikipedia article to another using only the links on the page, against the clock. Articles load live from Wikipedia.</p>
+<div class="actions"><a class="play" href="../play/wikipedia-sprint/">Play</a><a class="more" href="../projects/wikipedia-sprint.html">About</a></div>
+</div>
+</article>
+<article class="game">
+<div class="shot"><img src="img/tidemark.jpg" alt="Tidemark’s island, with gathering and crafting controls." width="1125" height="750" loading="lazy"/></div>
+<div class="body">
+<div class="meta"><span>Exploration · cosy</span><span class="state">Prototype</span></div>
+<h3>Tidemark</h3>
+<p class="tag">A small island. A reason to explore.</p>
+<p class="desc">Gather, fish, cook and make your way to restoring the island beacon. Works with a keyboard or touch.</p>
+<div class="actions"><a class="play" href="../play/tidemark/">Play</a><a class="more" href="../projects/tidemark.html">About</a></div>
+</div>
+</article>
+<article class="game">
+<div class="shot"><img src="img/ai-lab-tycoon.jpg" alt="AI Lab Tycoon’s compute allocation screen." width="957" height="750" loading="lazy"/></div>
+<div class="body">
+<div class="meta"><span>Strategy</span><span class="state">Prototype</span></div>
+<h3>AI Lab Tycoon</h3>
+<p class="tag">Train. Serve. Understand.</p>
+<p class="desc">Run an AI lab and split your compute between building capability, serving customers and understanding what you have built.</p>
+<div class="actions"><a class="play" href="../play/ai-lab-tycoon/">Play</a><a class="more" href="../projects/ai-lab-tycoon.html">About</a></div>
+</div>
+</article>
+</div>
+</section>
+
+<section aria-labelledby="phone">
+<span class="eyebrow">On iPhone</span>
+<h2 id="phone">In your pocket</h2>
+<div class="grid">
+<article class="game">
+<div class="shot portrait"><img src="img/blipstorm.jpg" alt="Blipstorm gameplay with its rings, timing target and score." width="598" height="1300" loading="lazy"/></div>
+<div class="body">
+<div class="meta"><span>Arcade · iOS</span><span class="state">Released</span></div>
+<h3>Blipstorm</h3>
+<p class="tag">One tap. Another boss. One more go.</p>
+<p class="desc">A retro one-tap arcade game about timing shrinking rings. Version 1.2, the boss update, is out now.</p>
+<div class="actions"><a class="play" href="https://apps.apple.com/gb/app/blipstorm/id6822933423" rel="noopener noreferrer" target="_blank">Get it on the App Store</a><a class="more" href="../projects/blipstorm.html">About</a></div>
+</div>
+</article>
+</div>
+</section>
+
+<section aria-labelledby="soon">
+<span class="eyebrow">Coming later</span>
+<h2 id="soon">In the workshop</h2>
+<div class="grid">
+<article class="game">
+<div class="shot"><img src="img/khalkos.jpg" alt="Khalkos’s realm screen: the twelve regions of the continent of Avarra." width="1200" height="750" loading="lazy"/></div>
+<div class="body">
+<div class="meta"><span>Role-playing · strategy</span><span class="state">In play-testing</span></div>
+<h3>Khalkos</h3>
+<p class="tag">A Bronze Age world that keeps moving without you.</p>
+<p class="desc">Trade, fight, perform and lead across an invented continent of rival gods and powers. Not playable online yet.</p>
+<div class="actions"><a class="more" href="../projects/khalkos.html">About the project</a></div>
+</div>
+</article>
+</div>
+<p class="note">Browser games keep any saves in your own browser. There are no accounts, adverts or tracking on this site. Wikipedia Sprint loads articles live from Wikipedia while you play. See <a href="../privacy.html">Privacy</a> for the details.</p>
+</section>
+</main>
+<div class="wrap">
+<footer>
+<span>© 2026 Keir Thompson · AI ProjecX</span>
+<nav aria-label="Footer navigation"><a href="../index.html">Portfolio</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a><a href="../accessibility.html">Accessibility</a></nav>
+</footer>
+</div>
+</body>
+</html>

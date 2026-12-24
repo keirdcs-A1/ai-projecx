@@ -2,13 +2,13 @@
 
 The public portfolio of Keir Thompson: software, games and experiments built with AI coding agents.
 
-Live site: https://keirdcs-a1.github.io/ai-projecx/ (GitHub Pages). A Vercel copy is being set up from this same repo; once it is confirmed working it becomes the main address.
+Vercel hosts the main site at https://ai-projecx.vercel.app/. GitHub Pages serves a second copy at https://keirdcs-a1.github.io/ai-projecx/.
 
 ## What is in here
 
 - `index.html`, `about.html`, `archive.html`, `trust.html`, `privacy.html`, `terms.html`, `accessibility.html`: the site pages.
 - `projects/`: one page per project.
-- `play/` and `tools/`: standalone browser apps (Evolution Sandbox, Vaelor, AI Lab Tycoon, Wikipedia Sprint, Tidemark, Monthly Budget Planner, Iran Situation Monitor). Each has `EXPORT-NOTES.md` with its data notes and licences.
+- `play/` and `tools/`: standalone browser apps (Evolution Sandbox, Vaelor, AI Lab Tycoon, Wikipedia Sprint, Tidemark, Monthly Budget Planner). Each has `EXPORT-NOTES.md` with its data notes and licences.
 
 Everything is plain static files: no build step, no server, no accounts, cookies or analytics.
 
@@ -28,4 +28,4 @@ Then open http://localhost:8000/. The apps need a local server like this; double
 
 ## Iran Situation Monitor
 
-The monitor shows a saved snapshot (`tools/iran-monitor/snapshot.json`). It does not update itself. `tools/iran-monitor/examples/snapshot-pages.yml` is an example scheduled job and is not switched on.
+The archived monitor retains a saved snapshot from 22 November 2026 (`tools/iran-monitor/snapshot.json`). It does not update itself. `tools/iran-monitor/examples/snapshot-pages.yml` is an example scheduled job and is not switched on.
